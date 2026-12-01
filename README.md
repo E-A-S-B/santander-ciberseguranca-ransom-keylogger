@@ -1,5 +1,3 @@
-# santander-ciberseguranca-ransom-keylogger
-
 # 🛡️ Simulação Educacional de Ransomware e Keylogger em Python
 
 > **Projeto prático desenvolvido para o Bootcamp Santander - Cibersegurança do Zero à Prática na [DIO (Digital Innovation One)](https://dio.me).**
