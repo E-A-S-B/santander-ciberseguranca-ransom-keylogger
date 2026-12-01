@@ -21,8 +21,6 @@ O objetivo deste projeto é compreender o funcionamento interno de ameaças comu
 └── keylogger_exfil.py         # Simulador didático de captura de teclas e envio SMTP
 ```
 
-*(Observação: caso mantenha os arquivos com extensão `.txt`, renomeie-os para `.py` antes da execução em laboratório.)*
-
 ---
 
 ## ⚙️ Pré-requisitos do Laboratório
